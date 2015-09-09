@@ -1,35 +1,35 @@
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr001.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr001.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr002.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr002.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr003.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr003.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr004.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr004.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr005.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr005.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr006.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr006.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr007.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr007.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr008.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr008.PNG)
 
 1. O
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/Tutorial/master/images/gdxcr009.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr009.PNG)
