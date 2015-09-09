@@ -1,0 +1,5 @@
+Welcome to the LibGDX-Template wiki!
+
+[[Create a Repository]]
+[[Clone a Repository]]
+[[Commit/Push]]
