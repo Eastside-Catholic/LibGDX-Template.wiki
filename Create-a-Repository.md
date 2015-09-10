@@ -1,35 +1,31 @@
-1. O
+1. From your/your organization's home page, click "+ New Repository"
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr001.PNG)
 
-1. O
+1. Choose a repository name, leaving "Initialize this repository..." unchecked. Click Create repository.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr002.PNG)
 
-1. O
+1. In the github client, click "+". In the menu that comes up, click "Clone". Select the repository that you created, and click "Clone <repo>"
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr003.PNG)
 
-1. O
+1. Select the folder to clone it into.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr004.PNG)
 
-1. O
+1. Open (gdx-setup.jar)[https://libgdx.badlogicgames.com/nightlies/dist/gdx-setup.jar]. Under "Destination:", click "Browse", go to the folder from step 4, and select the folder with the same name as the repository. Uncheck Android, and click Generate.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr005.PNG)
 
-1. O
+1. It will complain that the destination is not empty. Click Yes.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr006.PNG)
 
-1. O
+1. When it says "BUILD SUCCESSFUL", close the LibGDX window.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr007.PNG)
 
-1. O
+1. In the github client, click "[Number] uncommitted change(s)", type a commit message ("Initial Commit" recommended) in "Summary", click "Commit to Master". Click Sync to push the commit to github.
 
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr008.PNG)
-
-1. O
-
-    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr009.PNG)
+    ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcom.PNG)
