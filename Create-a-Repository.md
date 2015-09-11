@@ -26,6 +26,6 @@
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr007.PNG)
 
-8. In the github client, click "[Number] uncommitted change(s)", type a commit message ("Initial Commit" recommended) in "Summary", click "Commit to Master". Click Sync to push the commit to github.
+8. In the github client, click "[Number] uncommitted change(s)", type a commit message ("Initial Commit" recommended) in "Summary", click "Commit to Master". Click Publish or Sync to push the commit to github.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcom.PNG)
