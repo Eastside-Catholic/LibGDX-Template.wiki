@@ -6,7 +6,7 @@
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr004.PNG)
 
-**Gradle must be installed. Follow the [linked instructions](http://realsearchgroup.org/SEMaterials/tutorials/install_plugin/index_v35.html#section1_0), using http://dist.springsource.com/snapshot/TOOLS/gradle/nightly as the plugin site.**
+    **Gradle must be installed. Follow the [linked instructions](http://realsearchgroup.org/SEMaterials/tutorials/install_plugin/index_v35.html#section1_0), using http://dist.springsource.com/snapshot/TOOLS/gradle/nightly as the plugin site.**
 
 1. In Eclipse, click File>Import
 
