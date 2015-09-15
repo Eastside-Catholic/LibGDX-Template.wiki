@@ -14,7 +14,7 @@
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr004.PNG)
 
-5. Open [gdx-setup.jar](https://libgdx.badlogicgames.com/nightlies/dist/gdx-setup.jar). Under "Destination:", click "Browse", go to the folder from step 4, and select the folder with the same name as the repository. Uncheck Android, and click Generate.
+5. Open [gdx-setup.jar](https://libgdx.badlogicgames.com/nightlies/dist/gdx-setup.jar). **Select a unique name for your project in the "Name:" field.** Under "Destination:", click "Browse", go to the folder from step 4, and select the folder with the same name as the repository. Uncheck Android, and click Generate.
 
     ![](https://raw.githubusercontent.com/Eastside-Catholic/LibGDX-Template/master/docimages/gdxcr005.PNG)
 
